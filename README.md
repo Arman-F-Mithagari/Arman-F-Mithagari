@@ -33,7 +33,7 @@
 <img src="https://github-readme-stats.vercel.app/api?username=Arman-F-Mithagari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="175" alt="GitHub stats"/>
 <img src="https://streak-stats.demolab.com?user=Arman-F-Mithagari&theme=tokyonight&hide_border=true&background=0D1117" height="175" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arman-F-Mithagari&bg_color=0D1117&color=58A6FF&line=F85D7F&point=FFFFFF&hide_border=true&area=true" width="95%" alt="Activity graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arman-F-Mithagari&theme=tokyonight" width="95%" alt="Contribution graph"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arman-F-Mithagari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages"/>
 
