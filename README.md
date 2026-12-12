@@ -123,8 +123,9 @@ $ cat current_focus.txt
 
 ---
 
-## 🏆 Achievements
+## 🏆 Certifications & Achievements
 
+- 🎓 **Claude Academy: Claude Code in Action**, Anthropic (Dec 2026). Credential ID: `2a93f79e51bf76a773cb5077e7399b8c`
 - 📜 Microsoft Learn trophy: **Query and modify data with Transact-SQL**
 
 ---
