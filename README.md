@@ -30,13 +30,12 @@
 
 <div align="center">
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="95%" alt="Profile summary"/>
-
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Arman-F-Mithagari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="175" alt="GitHub stats"/>
 <img src="https://streak-stats.demolab.com?user=Arman-F-Mithagari&theme=tokyonight&hide_border=true&background=0D1117" height="175" alt="Contribution streak"/>
 
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="175" alt="Repos per language"/>
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="175" alt="Most committed language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arman-F-Mithagari&theme=tokyonight" width="95%" alt="Contribution graph"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arman-F-Mithagari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages"/>
 
 </div>
 
@@ -94,17 +93,6 @@
 </details>
 
 <!--PROJECTS:START-->
-<details>
-<summary><b>📦 websites-projects</b></summary>
-<br/>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=flat-square)
-
-> Project in progress.
-
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/websites-projects)
-
-</details>
 <!--PROJECTS:END-->
 
 ---
@@ -115,17 +103,17 @@
 
 **Languages**<br/>
 <!--LANG:START-->
-<img src="https://skillicons.dev/icons?i=kotlin,java,py,js,css,html" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=kotlin,java,python" alt="Kotlin, Java, Python"/>
 <!--LANG:END-->
 
 **Android & Backend**<br/>
 <!--BACKEND:START-->
-<img src="https://skillicons.dev/icons?i=androidstudio,spring" alt="Android and backend"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,spring" alt="Android Studio, Spring"/>
 <!--BACKEND:END-->
 
 **Database & Tools**<br/>
 <!--TOOLS:START-->
-<img src="https://skillicons.dev/icons?i=mysql,postman,git,github" alt="Database and tools"/>
+<img src="https://skillicons.dev/icons?i=mysql,postman,git,github" alt="MySQL, Postman, Git, GitHub"/>
 <!--TOOLS:END-->
 
 </div>
