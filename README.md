@@ -111,6 +111,20 @@
 
 ---
 
+## 🔎 Detected From My Repositories
+
+<!--TECH:START-->
+<!--TECH:END-->
+
+---
+
+## 🆕 Latest Repositories
+
+<!--PROJECTS:START-->
+<!--PROJECTS:END-->
+
+---
+
 ## 📈 Current Focus
 
 ```bash
