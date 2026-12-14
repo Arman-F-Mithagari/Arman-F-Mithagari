@@ -30,12 +30,13 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Arman-F-Mithagari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="175" alt="GitHub stats"/>
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="95%" alt="Profile summary"/>
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub stats"/>
 <img src="https://streak-stats.demolab.com?user=Arman-F-Mithagari&theme=tokyonight&hide_border=true&background=0D1117" height="175" alt="Contribution streak"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arman-F-Mithagari&theme=tokyonight" width="95%" alt="Contribution graph"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arman-F-Mithagari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages"/>
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="175" alt="Repos per language"/>
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="175" alt="Most committed language"/>
 
 </div>
 
