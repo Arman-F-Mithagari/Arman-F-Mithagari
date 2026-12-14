@@ -20,7 +20,7 @@ jobs:
           OWNER: ${{ github.repository_owner }}
         run: |
           python3 - <<'PY'
-          import json, os, re, urllib.request
+          import json, os, re, urllib.parse, urllib.request
 
           owner = os.environ["OWNER"]
           req = urllib.request.Request(
@@ -28,6 +28,25 @@ jobs:
               headers={"Authorization": f"Bearer {os.environ['TOKEN']}"},
           )
           repos = json.load(urllib.request.urlopen(req))
+
+          def badge(label, color):
+              safe = urllib.parse.quote(label.replace("-", "--").replace("_", "__"), safe="")
+              return f"![{label}](https://img.shields.io/badge/{safe}-{color}?style=for-the-badge)"
+
+          sizes, topics = {}, set()
+          for r in repos:
+              if r["fork"] or r["name"].lower() == owner.lower():
+                  continue
+              topics.update(r.get("topics", []))
+              lang_req = urllib.request.Request(r["languages_url"], headers=dict(req.header_items()))
+              for name, size in json.load(urllib.request.urlopen(lang_req)).items():
+                  sizes[name] = sizes.get(name, 0) + size
+
+          tech = []
+          if sizes:
+              tech.append("**Languages:** " + " ".join(badge(n, "302b63") for n in sorted(sizes, key=sizes.get, reverse=True)))
+          if topics:
+              tech.append("**Technologies:** " + " ".join(badge(t, "0A66C2") for t in sorted(topics)))
 
           lines = []
           for r in repos:
@@ -43,16 +62,17 @@ jobs:
                   break
 
           readme = open("README.md", encoding="utf-8").read()
-          pattern = r"(<!--PROJECTS:START-->).*?(<!--PROJECTS:END-->)"
-          new, count = re.subn(
-              pattern,
-              lambda m: m[1] + "\n" + "\n".join(lines) + "\n" + m[2],
-              readme,
-              flags=re.S,
-          )
-          if count == 0:
-              raise SystemExit("Markers not found in README.md")
-          open("README.md", "w", encoding="utf-8").write(new)
+          for tag, body in (("TECH", "\n\n".join(tech)), ("PROJECTS", "\n".join(lines))):
+              pattern = rf"(<!--{tag}:START-->).*?(<!--{tag}:END-->)"
+              readme, count = re.subn(
+                  pattern,
+                  lambda m: m[1] + "\n" + body + "\n" + m[2],
+                  readme,
+                  flags=re.S,
+              )
+              if count == 0:
+                  raise SystemExit(f"{tag} markers not found in README.md")
+          open("README.md", "w", encoding="utf-8").write(readme)
           PY
 
       - name: Commit if changed
