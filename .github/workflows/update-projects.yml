@@ -1,1 +1,64 @@
+name: Update latest repositories
 
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # about every 3 hours
+  workflow_dispatch:          # lets you run it by hand
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rebuild the repository list
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+
+          owner = os.environ["OWNER"]
+          req = urllib.request.Request(
+              f"https://api.github.com/users/{owner}/repos?sort=pushed&per_page=100",
+              headers={"Authorization": f"Bearer {os.environ['TOKEN']}"},
+          )
+          repos = json.load(urllib.request.urlopen(req))
+
+          lines = []
+          for r in repos:
+              if r["fork"] or r["name"].lower() == owner.lower():
+                  continue
+              text = f"- [**{r['name']}**]({r['html_url']})"
+              if r["description"]:
+                  text += f": {r['description']}"
+              if r["language"]:
+                  text += f" `{r['language']}`"
+              lines.append(text)
+              if len(lines) == 6:
+                  break
+
+          readme = open("README.md", encoding="utf-8").read()
+          pattern = r"(<!--PROJECTS:START-->).*?(<!--PROJECTS:END-->)"
+          new, count = re.subn(
+              pattern,
+              lambda m: m[1] + "\n" + "\n".join(lines) + "\n" + m[2],
+              readme,
+              flags=re.S,
+          )
+          if count == 0:
+              raise SystemExit("Markers not found in README.md")
+          open("README.md", "w", encoding="utf-8").write(new)
+          PY
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update latest repositories"
+          git push
