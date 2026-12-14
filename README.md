@@ -93,6 +93,17 @@
 </details>
 
 <!--PROJECTS:START-->
+<details>
+<summary><b>📦 websites-projects</b></summary>
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=flat-square)
+
+> Project in progress.
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/websites-projects)
+
+</details>
 <!--PROJECTS:END-->
 
 ---
@@ -103,17 +114,17 @@
 
 **Languages**<br/>
 <!--LANG:START-->
-<img src="https://skillicons.dev/icons?i=kotlin,java,python" alt="Kotlin, Java, Python"/>
+<img src="https://skillicons.dev/icons?i=kotlin,java,py,js,css,html" alt="Languages"/>
 <!--LANG:END-->
 
 **Android & Backend**<br/>
 <!--BACKEND:START-->
-<img src="https://skillicons.dev/icons?i=androidstudio,spring" alt="Android Studio, Spring"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,spring" alt="Android and backend"/>
 <!--BACKEND:END-->
 
 **Database & Tools**<br/>
 <!--TOOLS:START-->
-<img src="https://skillicons.dev/icons?i=mysql,postman,git,github" alt="MySQL, Postman, Git, GitHub"/>
+<img src="https://skillicons.dev/icons?i=mysql,postman,git,github" alt="Database and tools"/>
 <!--TOOLS:END-->
 
 </div>
