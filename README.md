@@ -92,6 +92,9 @@
 
 </details>
 
+<!--PROJECTS:START-->
+<!--PROJECTS:END-->
+
 ---
 
 ## 🛠️ Tech Stack
@@ -99,29 +102,21 @@
 <div align="center">
 
 **Languages**<br/>
+<!--LANG:START-->
 <img src="https://skillicons.dev/icons?i=kotlin,java,python" alt="Kotlin, Java, Python"/>
+<!--LANG:END-->
 
 **Android & Backend**<br/>
+<!--BACKEND:START-->
 <img src="https://skillicons.dev/icons?i=androidstudio,spring" alt="Android Studio, Spring"/>
+<!--BACKEND:END-->
 
 **Database & Tools**<br/>
+<!--TOOLS:START-->
 <img src="https://skillicons.dev/icons?i=mysql,postman,git,github" alt="MySQL, Postman, Git, GitHub"/>
+<!--TOOLS:END-->
 
 </div>
-
----
-
-## 🔎 Detected From My Repositories
-
-<!--TECH:START-->
-<!--TECH:END-->
-
----
-
-## 🆕 Latest Repositories
-
-<!--PROJECTS:START-->
-<!--PROJECTS:END-->
 
 ---
 
