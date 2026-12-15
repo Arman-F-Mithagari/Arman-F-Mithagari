@@ -74,6 +74,13 @@
 
 > A booking platform designed around an interactive 3D auditorium.
 
+**Built so far (backend)**
+- ✅ User registration and login with JWT authentication
+- ✅ Role-based and theatre-level (tenant-aware) authorization
+- ✅ Theatre management API
+- ✅ Versioned database schema for theatres, shows, seats and bookings (Flyway migrations)
+- ✅ Redis configured
+
 **Planned features**
 - 💺 3D seat selection with real-time availability
 - 🎟️ QR-based digital tickets
