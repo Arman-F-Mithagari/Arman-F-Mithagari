@@ -1,83 +1,160 @@
-# Hi, I'm Arman Mithagari 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Arman%20Mithagari&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20%7C%20Java%20Backend%20%7C%20Builder&descAlignY=58&descSize=17&descColor=a0aec0" width="100%"/>
 
-### Computer Engineering Student | Android Developer | Kotlin & Java
+<div align="center">
 
-I'm a Computer Engineering student passionate about building practical software applications, especially Android applications and backend systems.
+<a href="https://www.linkedin.com/in/arman-mithagari-539158329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Arman-F-Mithagari"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://komarev.com/ghpvc/?username=Arman-F-Mithagari&color=58A6FF&style=for-the-badge&label=Profile+Views" alt="Profile views"/>
 
-I enjoy learning new technologies, solving programming problems, and turning ideas into functional projects.
+<br/><br/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Aspiring+Android+%26+Software+Developer;Kotlin+%7C+Jetpack+Compose+%7C+Spring+Boot;Creator+of+StudentLink+Pro;Now+building+Cineverse+%F0%9F%8E%AC" alt="Typing animation"/>
 
-## 👨‍💻 About Me
-
-- 🎓 Computer Engineering Student
-- 📱 Interested in Android Development
-- 💻 Working with Kotlin, Java and Spring Boot
-- 🚀 Building real-world application projects
-- 🌱 Currently improving my DSA and backend development skills
-- 🎯 Aspiring Software Engineer
+</div>
 
 ---
 
+## 🧬 About Me
 
-## 🛠️ Technologies I Work With
+<table>
+<tr><td><b>🎓 Education</b></td><td>Engineering student, Siddhant College of Engineering</td></tr>
+<tr><td><b>🎯 Goal</b></td><td>Android and software developer</td></tr>
+<tr><td><b>📱 Focus</b></td><td>Android apps with Java backends</td></tr>
+<tr><td><b>🔭 Building</b></td><td>Cineverse, a movie ticket booking platform</td></tr>
+<tr><td><b>🌱 Learning</b></td><td>Java backend and Kotlin Multiplatform</td></tr>
+</table>
 
-<!--START_SECTION:languages-->
-![Kotlin](https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logoColor=white) **80.6%**  
-![Java](https://img.shields.io/badge/Java-b07219?style=flat-square&logoColor=white) **13.0%**  
-![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logoColor=white) **4.3%**  
-![CSS](https://img.shields.io/badge/CSS-563d7c?style=flat-square&logoColor=white) **1.2%**  
-![HTML](https://img.shields.io/badge/HTML-e34c26?style=flat-square&logoColor=white) **0.9%**
-<!--END_SECTION:languages-->
+---
 
-### Frameworks & Tools
+## 📊 GitHub Analytics
 
-<!-- Keep this section manually updated -->
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+<div align="center">
+
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="95%" alt="Profile summary"/>
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com?user=Arman-F-Mithagari&theme=tokyonight&hide_border=true&background=0D1117" height="175" alt="Contribution streak"/>
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="175" alt="Repos per language"/>
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="175" alt="Most committed language"/>
+
+</div>
+
+---
+
+## 🚀 Projects
+
+<details open>
+<summary><b>🎓 StudentLink Pro</b> — <i>Student management system</i></summary>
+<br/>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+> An Android app with a Spring Boot and MySQL backend for managing students and attendance.
+
+- ✅ Login and student management (add, edit, delete, search)
+- ✅ Attendance marking and history
+- ✅ Automatic attendance percentage and low-attendance identification
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/StudentLink-Pro)
+
+</details>
+
+<details>
+<summary><b>🎬 Cineverse</b> — <i>3D movie ticket booking · 🚧 In development</i></summary>
+<br/>
+
+![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+> A booking platform designed around an interactive 3D auditorium.
+
+**Planned features**
+- 💺 3D seat selection with real-time availability
+- 🎟️ QR-based digital tickets
+- 🧑‍💼 Admin and staff dashboard
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/Cineverse)
+
+</details>
+
+<details>
+<summary><b>☕ Java Projects</b> — <i>Practice collection</i></summary>
+<br/>
+
+> A collection of projects written in Java.
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/JAVA-Projects)
+
+</details>
+
+<!--PROJECTS:START-->
+<details>
+<summary><b>📦 websites-projects</b></summary>
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=flat-square)
+
+> Project in progress.
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/websites-projects)
+
+</details>
+<!--PROJECTS:END-->
 
 ---
 
-## 📊 GitHub Statistics
+## 🛠️ Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arman-F-Mithagari&show_icons=true&theme=transparent&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arman-F-Mithagari&layout=compact&theme=transparent&hide_border=true)
+**Languages**<br/>
+<!--LANG:START-->
+<img src="https://skillicons.dev/icons?i=kotlin,java,py,js,css,html" alt="Languages"/>
+<!--LANG:END-->
 
----
+**Android & Backend**<br/>
+<!--BACKEND:START-->
+<img src="https://skillicons.dev/icons?i=androidstudio,spring" alt="Android and backend"/>
+<!--BACKEND:END-->
 
-## 🚀 Featured Projects
+**Database & Tools**<br/>
+<!--TOOLS:START-->
+<img src="https://skillicons.dev/icons?i=mysql,postman,git,github" alt="Database and tools"/>
+<!--TOOLS:END-->
 
-### 🎬 Cineverse
-A movie ticket booking ecosystem focused on modern mobile experiences and backend architecture.
-
-**Technologies:** Kotlin Multiplatform, Compose Multiplatform, Java Spring Boot, PostgreSQL, Redis.
-
-### 🎓 StudentLink Pro
-A student management application built to explore Android development and application architecture.
-
-**Technologies:** Kotlin, Jetpack Compose, Room, Spring Boot.
-
-### 💻 Java Projects
-A collection of Java programming projects and experiments.
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## 📈 Current Focus
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arman-F-Mithagari&show_icons=true&theme=transparent&hide_border=true)
+```bash
+$ cat current_focus.txt
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arman-F-Mithagari&layout=compact&theme=transparent&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arman-mithagari/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari)
+[🎬] Cineverse        → Movie ticket booking with 3D seat selection
+[📱] Android          → Kotlin, Jetpack Compose, Compose Multiplatform
+[⚙️] Backend          → Java and Spring Boot
+```
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🏆 Certifications & Achievements
+
+- 🎓 **Claude Academy: Claude Code in Action**, Anthropic (Dec 2026). Credential ID: `2a93f79e51bf76a773cb5077e7399b8c`
+- 📜 Microsoft Learn trophy: **Query and modify data with Transact-SQL**
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer" width="100%"/>
+
+**Thanks for stopping by — let's connect! 🚀**
+
+</div>
