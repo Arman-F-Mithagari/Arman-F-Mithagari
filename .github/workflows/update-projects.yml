@@ -1,120 +1,114 @@
-
-name: Update GitHub Profile
+name: Update latest repositories
 
 on:
   schedule:
-    - cron: "0 3 * * 1"
-  workflow_dispatch:
+    - cron: "17 */3 * * *"   # about every 3 hours
+  workflow_dispatch:          # lets you run it by hand
 
 permissions:
   contents: write
 
 jobs:
-  update-profile:
+  update:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Generate language statistics
-        uses: actions/github-script@v7
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          script: |
-            const fs = require('fs');
-
-            const username = context.repo.owner;
-            const repo = context.repo.repo;
-
-            const repos = await github.paginate(
-              github.rest.repos.listForUser,
-              {
-                username,
-                type: 'owner',
-                per_page: 100
-              }
-            );
-
-            const languages = {};
-
-            for (const repoData of repos) {
-              if (repoData.fork || repoData.private) continue;
-
-              try {
-                const response = await github.rest.repos.listLanguages({
-                  owner: username,
-                  repo: repoData.name
-                });
-
-                for (const [language, bytes] of Object.entries(response.data)) {
-                  languages[language] = (languages[language] || 0) + bytes;
-                }
-              } catch (error) {
-                core.warning(`Could not scan ${repoData.name}: ${error.message}`);
-              }
-            }
-
-            const total = Object.values(languages)
-              .reduce((sum, bytes) => sum + bytes, 0);
-
-            const sorted = Object.entries(languages)
-              .sort((a, b) => b[1] - a[1]);
-
-            const colors = {
-              Java: 'b07219',
-              Kotlin: 'A97BFF',
-              Python: '3572A5',
-              JavaScript: 'f1e05a',
-              TypeScript: '3178c6',
-              HTML: 'e34c26',
-              CSS: '563d7c',
-              Dart: '00B4AB',
-              C: '555555',
-              'C++': 'f34b7d',
-              Go: '00ADD8',
-              Swift: 'F05138'
-            };
-
-            let output = '';
-
-            if (total === 0) {
-              output = '_No public repository language data found yet._';
-            } else {
-              output = sorted.map(([name, bytes]) => {
-                const percentage = ((bytes / total) * 100).toFixed(1);
-                const color = colors[name] || '6e7781';
-
-                return `![${name}](https://img.shields.io/badge/${encodeURIComponent(name)}-${color}?style=flat-square&logoColor=white) **${percentage}%**`;
-              }).join('  \n');
-            }
-
-            const readmePath = 'README.md';
-            let readme = fs.readFileSync(readmePath, 'utf8');
-
-            const start = '<!--START_SECTION:languages-->';
-            const end = '<!--END_SECTION:languages-->';
-
-            if (!readme.includes(start) || !readme.includes(end)) {
-              core.setFailed('Language section markers not found in README.md');
-              return;
-            }
-
-            const section = `${start}\n${output}\n${end}`;
-
-            readme = readme.replace(
-              new RegExp(`${start}[\\s\\S]*?${end}`),
-              () => section
-            );
-
-            fs.writeFileSync(readmePath, readme);
-
-      - name: Commit updated README
+      - name: Rebuild the repository list
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
         run: |
+          python3 - <<'PY'
+          import html, json, os, re, urllib.parse, urllib.request
+
+          owner = os.environ["OWNER"]
+          headers = {"Authorization": f"Bearer {os.environ['TOKEN']}"}
+
+          def get(url):
+              return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=headers)))
+
+          repos = [
+              r for r in get(f"https://api.github.com/users/{owner}/repos?sort=pushed&per_page=100")
+              if not r["fork"] and r["name"].lower() != owner.lower()
+          ]
+          readme = open("README.md", encoding="utf-8").read()
+
+          def replace(tag, body):
+              global readme
+              pattern = rf"(<!--{tag}:START-->).*?(<!--{tag}:END-->)"
+              readme, count = re.subn(pattern, lambda m: m[1] + "\n" + body + "\n" + m[2], readme, flags=re.S)
+              if count == 0:
+                  raise SystemExit(f"{tag} markers not found in README.md")
+
+          # Languages and topics found across your public repos
+          sizes, topics = {}, set()
+          for r in repos:
+              topics.update(r.get("topics", []))
+              for name, size in get(r["languages_url"]).items():
+                  sizes[name] = sizes.get(name, 0) + size
+
+          language_icons = {
+              "Kotlin": "kotlin", "Java": "java", "Python": "py", "JavaScript": "js",
+              "TypeScript": "ts", "HTML": "html", "CSS": "css", "C": "c", "C++": "cpp",
+              "C#": "cs", "Dart": "dart", "Swift": "swift", "Go": "go", "Rust": "rust", "PHP": "php",
+          }
+          backend_icons = {
+              "android": "androidstudio", "spring": "spring", "spring-boot": "spring",
+              "firebase": "firebase", "react": "react", "nodejs": "nodejs",
+              "flask": "flask", "django": "django", "hibernate": "hibernate",
+          }
+          tool_icons = {
+              "mysql": "mysql", "postgresql": "postgres", "redis": "redis", "mongodb": "mongodb",
+              "sqlite": "sqlite", "docker": "docker", "postman": "postman", "gradle": "gradle",
+              "maven": "maven", "aws": "aws", "blender": "blender", "github-actions": "githubactions",
+          }
+
+          def row(tag, base, found, label):
+              # base icons always stay; detected ones are added after them
+              ids = list(dict.fromkeys(base + found))
+              replace(tag, f'<img src="https://skillicons.dev/icons?i={",".join(ids)}" alt="{label}"/>')
+
+          row("LANG", ["kotlin", "java", "py"],
+              [language_icons[n] for n in sorted(sizes, key=sizes.get, reverse=True) if n in language_icons], "Languages")
+          row("BACKEND", ["androidstudio", "spring"],
+              [backend_icons[t] for t in sorted(topics) if t in backend_icons], "Android and backend")
+          row("TOOLS", ["mysql", "postman", "git", "github"],
+              [tool_icons[t] for t in sorted(topics) if t in tool_icons], "Database and tools")
+
+          # Cards for repos that don't already have a hand-written card
+          manual = re.sub(r"<!--PROJECTS:START-->.*?<!--PROJECTS:END-->", "", readme, flags=re.S).lower()
+          cards = []
+          for r in repos:
+              if re.search(re.escape(r["html_url"].lower()) + r"(?![\w.-])", manual):
+                  continue
+              about = html.escape(r["description"] or "Project in progress.")
+              badge = ""
+              if r["language"]:
+                  label = urllib.parse.quote(r["language"].replace("-", "--"), safe="")
+                  badge = f"![{r['language']}](https://img.shields.io/badge/{label}-302b63?style=flat-square)\n\n"
+              cards.append(
+                  f"<details>\n<summary><b>📦 {r['name']}</b></summary>\n<br/>\n\n{badge}> {about}\n\n"
+                  f"[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)]({r['html_url']})\n\n</details>"
+              )
+          replace("PROJECTS", "\n\n".join(cards))
+
+          open("README.md", "w", encoding="utf-8").write(readme)
+          PY
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || (
-            git commit -m "chore: update profile language statistics"
-            git push
-          )
+          git commit -am "Update latest repositories"
+          git push
+
+      - name: Generate the analytics cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || github.token }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          THEME: tokyonight
+          TIME_ZONE: Asia/Kolkata
