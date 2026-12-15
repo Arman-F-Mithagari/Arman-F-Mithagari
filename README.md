@@ -23,7 +23,11 @@ I enjoy learning new technologies, solving programming problems, and turning ide
 ## 🛠️ Technologies I Work With
 
 <!--START_SECTION:languages-->
-_Updating automatically from my public GitHub repositories..._
+![Kotlin](https://img.shields.io/badge/Kotlin-A97BFF?style=flat-square&logoColor=white) **80.6%**  
+![Java](https://img.shields.io/badge/Java-b07219?style=flat-square&logoColor=white) **13.0%**  
+![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logoColor=white) **4.3%**  
+![CSS](https://img.shields.io/badge/CSS-563d7c?style=flat-square&logoColor=white) **1.2%**  
+![HTML](https://img.shields.io/badge/HTML-e34c26?style=flat-square&logoColor=white) **0.9%**
 <!--END_SECTION:languages-->
 
 ### Frameworks & Tools
