@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/arman-mithagari-539158329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/arman-mithagari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/Arman-F-Mithagari"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://komarev.com/ghpvc/?username=Arman-F-Mithagari&color=58A6FF&style=for-the-badge&label=Profile+Views" alt="Profile views"/>
 
