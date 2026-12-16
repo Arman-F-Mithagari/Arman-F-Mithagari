@@ -102,12 +102,24 @@
 
 <!--PROJECTS:START-->
 <details>
+<summary><b>📦 Portofolio</b></summary>
+<br/>
+
+![HTML](https://img.shields.io/badge/HTML-302b63?style=flat-square)
+
+>  My personal developer portfolio: projects, skills, and live demos in one place.
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/Portofolio)
+
+</details>
+
+<details>
 <summary><b>📦 websites-projects</b></summary>
 <br/>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=flat-square)
 
-> Project in progress.
+> Web projects: 3D page and inventory frontend in HTML, CSS and JavaScript
 
 [![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/websites-projects)
 
@@ -122,7 +134,7 @@
 
 **Languages**<br/>
 <!--LANG:START-->
-<img src="https://skillicons.dev/icons?i=kotlin,java,py,js,css,html" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=kotlin,java,py,html,js,css" alt="Languages"/>
 <!--LANG:END-->
 
 **Android & Backend**<br/>
