@@ -3,6 +3,7 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/arman-mithagari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://arman-mithagari.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/Arman-F-Mithagari"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://komarev.com/ghpvc/?username=Arman-F-Mithagari&color=58A6FF&style=for-the-badge&label=Profile+Views" alt="Profile views"/>
 
@@ -17,6 +18,7 @@
 ## 🧬 About Me
 
 <table>
+<tr><td><b>🌐 Portfolio</b></td><td><a href="https://arman-mithagari.netlify.app/">arman-mithagari.netlify.app</a></td></tr>
 <tr><td><b>🎓 Education</b></td><td>Engineering student, Siddhant College of Engineering</td></tr>
 <tr><td><b>🎯 Goal</b></td><td>Android and software developer</td></tr>
 <tr><td><b>📱 Focus</b></td><td>Android apps with Java backends</td></tr>
