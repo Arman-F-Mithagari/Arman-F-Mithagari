@@ -104,6 +104,18 @@
 
 <!--PROJECTS:START-->
 <details>
+<summary><b>📦 websites-projects</b></summary>
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=flat-square)
+
+> Web projects: 3D page and inventory frontend in HTML, CSS and JavaScript
+
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/websites-projects)
+
+</details>
+
+<details>
 <summary><b>📦 Python</b></summary>
 <br/>
 
@@ -124,18 +136,6 @@
 >  My personal developer portfolio: projects, skills, and live demos in one place.
 
 [![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/Portofolio)
-
-</details>
-
-<details>
-<summary><b>📦 websites-projects</b></summary>
-<br/>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=flat-square)
-
-> Web projects: 3D page and inventory frontend in HTML, CSS and JavaScript
-
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arman-F-Mithagari/websites-projects)
 
 </details>
 <!--PROJECTS:END-->
